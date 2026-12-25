@@ -84,6 +84,7 @@ Each problem folder contains:
 | [0198-house-robber](https://github.com/Piyush700gitt/LEETCODE/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Piyush700gitt/LEETCODE/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/Piyush700gitt/LEETCODE/tree/master/0213-house-robber-ii) |
+| [0238-product-of-array-except-self](https://github.com/Piyush700gitt/LEETCODE/tree/master/0238-product-of-array-except-self) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Piyush700gitt/LEETCODE/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/Piyush700gitt/LEETCODE/tree/master/0322-coin-change) |
 | [0368-largest-divisible-subset](https://github.com/Piyush700gitt/LEETCODE/tree/master/0368-largest-divisible-subset) |
@@ -593,6 +594,7 @@ Each problem folder contains:
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Piyush700gitt/LEETCODE/tree/master/0238-product-of-array-except-self) |
 | [1140-stone-game-ii](https://github.com/Piyush700gitt/LEETCODE/tree/master/1140-stone-game-ii) |
 | [1872-stone-game-viii](https://github.com/Piyush700gitt/LEETCODE/tree/master/1872-stone-game-viii) |
 | [3903-smallest-stable-index-i](https://github.com/Piyush700gitt/LEETCODE/tree/master/3903-smallest-stable-index-i) |
