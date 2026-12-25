@@ -95,6 +95,7 @@ Each problem folder contains:
 | [0486-predict-the-winner](https://github.com/Piyush700gitt/LEETCODE/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/Piyush700gitt/LEETCODE/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Piyush700gitt/LEETCODE/tree/master/0518-coin-change-ii) |
+| [0525-contiguous-array](https://github.com/Piyush700gitt/LEETCODE/tree/master/0525-contiguous-array) |
 | [0542-01-matrix](https://github.com/Piyush700gitt/LEETCODE/tree/master/0542-01-matrix) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Piyush700gitt/LEETCODE/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Piyush700gitt/LEETCODE/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -441,6 +442,7 @@ Each problem folder contains:
 | [0127-word-ladder](https://github.com/Piyush700gitt/LEETCODE/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Piyush700gitt/LEETCODE/tree/master/0139-word-break) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Piyush700gitt/LEETCODE/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0525-contiguous-array](https://github.com/Piyush700gitt/LEETCODE/tree/master/0525-contiguous-array) |
 | [0721-accounts-merge](https://github.com/Piyush700gitt/LEETCODE/tree/master/0721-accounts-merge) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Piyush700gitt/LEETCODE/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1048-longest-string-chain](https://github.com/Piyush700gitt/LEETCODE/tree/master/1048-longest-string-chain) |
@@ -595,6 +597,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Piyush700gitt/LEETCODE/tree/master/0238-product-of-array-except-self) |
+| [0525-contiguous-array](https://github.com/Piyush700gitt/LEETCODE/tree/master/0525-contiguous-array) |
 | [1140-stone-game-ii](https://github.com/Piyush700gitt/LEETCODE/tree/master/1140-stone-game-ii) |
 | [1872-stone-game-viii](https://github.com/Piyush700gitt/LEETCODE/tree/master/1872-stone-game-viii) |
 | [3903-smallest-stable-index-i](https://github.com/Piyush700gitt/LEETCODE/tree/master/3903-smallest-stable-index-i) |
